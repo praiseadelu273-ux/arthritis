@@ -1,0 +1,56 @@
+{
+  "name": "My Arthritis - Nigeria's Arthritis Care Guide",
+  "short_name": "My Arthritis",
+  "description": "Complete guide to managing arthritis in Nigeria with local foods, exercises, pain tracker, and specialist finder",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#15803d",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦴</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦴</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "medical", "lifestyle"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Pain Tracker",
+      "short_name": "Tracker",
+      "description": "Track your daily pain levels",
+      "url": "/index.html#tracker",
+      "icons": []
+    },
+    {
+      "name": "Food Guide",
+      "short_name": "Foods",
+      "description": "View arthritis-friendly Nigerian foods",
+      "url": "/index.html#specialist",
+      "icons": []
+    },
+    {
+      "name": "Exercises",
+      "short_name": "Exercises",
+      "description": "5-minute daily exercises",
+      "url": "/index.html#exercises",
+      "icons": []
+    },
+    {
+      "name": "Emergency",
+      "short_name": "Emergency",
+      "description": "Emergency contacts and symptoms",
+      "url": "/index.html#emergency",
+      "icons": []
+    }
+  ]
+}
